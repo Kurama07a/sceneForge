@@ -1,0 +1,5 @@
+{
+  "name": "AI Scene Generator",
+  "description": "A web application to generate character portraits and composite scenes using AI. Define characters, an art style, and a scene description to bring your vision to life in stunning 8K quality.",
+  "requestFramePermissions": []
+}
